@@ -1,5 +1,7 @@
 # [Q-WiSE](https://sensifai.com/en/portfolio/qwise) - Quantized AI-Powered Deep Wiener-Filter Speech Enhancement for Ultra-Low-Power Edge
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21871026.svg)](https://doi.org/10.5281/zenodo.21871026)
+
 Q-WiSE yields ultra-low-power, privacy-preserving speech enhancement ONNX with below 50 mW energy consumption,
 deployable on micro-edge platforms such as STM32, ESP32, and Nordic nRF53.
 
